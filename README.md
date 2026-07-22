@@ -6,9 +6,7 @@ Hi 👋, I'm <a href="YOUR_PORTFOLIO_LINK" target="_blank">Saksham Kaushik</a>
 Network Security | Cyber Security | VAPT Enthusiast from India 🇮🇳
 </h3>
 
-<p align="left">
-  <img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
-</p>
+
 
 <a target="_blank">
   <img align="right" top="300" height="300" width="400"
