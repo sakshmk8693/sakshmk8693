@@ -1,4 +1,42 @@
+<h1 align="center">
+Hi 👋, I'm <a href="YOUR_PORTFOLIO_LINK" target="_blank">Saksham Kaushik</a>
+</h1>
 
+<h3 align="center">
+Network Security | Cyber Security | VAPT Enthusiast from India 🇮🇳
+</h3>
+
+<p align="left">
+  <img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
+</p>
+
+<a target="_blank">
+  <img align="right" top="300" height="300" width="400"
+    src="https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif"
+    alt="Cyber Security GIF">
+</a>
+
+<br>
+
+- 🔐 Currently learning **CCNA, Network Security & Enterprise Networking**
+
+- 🛡️ Hands-on with **VAPT, OWASP Top 10, Burp Suite, Nmap, Nessus, Wireshark & Metasploit**
+
+- 🌐 Building **Enterprise Network Labs using Cisco Packet Tracer**
+
+- 💻 Working on **Cyber Security & Network Security Projects**
+
+- 🧪 Solved **100+ TryHackMe Labs** and **50+ PortSwigger Labs**
+
+- 📚 Currently improving **Linux Administration, Firewall Fundamentals & Python**
+
+- 🤝 Looking for **Cyber Security, Network Security, SOC Analyst, Firewall Engineer & VAPT opportunities**
+
+- 📫 Reach me at **Sakshmkaushik96@gmail.com**
+
+- ⚡ Fun Fact: I enjoy breaking lab environments to learn how to secure them.
+
+<br><br>
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/saksham_8693) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/sakshm-kaushik) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:sakshmkaushik96@gmail.com) 
 
